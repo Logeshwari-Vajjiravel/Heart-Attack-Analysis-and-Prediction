@@ -1,0 +1,46 @@
+## 📦 Project Dependencies & Environment Setup
+
+This project uses standard Python libraries for data analysis, visualization, and machine learning.  
+All required dependencies are listed in the `requirements.txt` file to ensure reproducibility and ease of setup.
+
+---
+
+## 📄 Requirements
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+
+## 🔍 Library Overview
+
+NumPy
+      Used for numerical computations, array operations, and mathematical functions required during data preprocessing and feature engineering.
+
+Pandas
+      Provides powerful data structures such as DataFrames for data loading, cleaning, manipulation, and exploratory data analysis.
+
+Matplotlib
+      Core visualization library used for plotting graphs, charts, ROC curves, and other performance visualizations.
+ 
+Seaborn
+      Built on top of Matplotlib, used for advanced statistical visualizations such as heatmaps, box plots, swarm plots, and pair plots during EDA.
+
+Scikit-learn
+      The primary machine learning library used for:
+   
+Model building (Logistic Regression, Decision Tree, SVM, Random Forest)
+
+Model evaluation (Accuracy, ROC, AUC)
+
+Hyperparameter optimization (GridSearchCV)
+
+Data preprocessing and scaling
+
+⚙️ How to Install Dependencies
+
+To install all required libraries at once, run the following command in the project directory:
+
+pip install -r requirements.txt
